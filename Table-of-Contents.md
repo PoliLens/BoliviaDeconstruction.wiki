@@ -5,6 +5,11 @@
 "Bolivia remained relatively politically stable until 1971, when Hugo Banzer led a coup d'état which replaced the socialist government of Juan José Torres with a military dictatorship headed by Banzer; Torres was murdered in Buenos Aires, Argentina by a right-wing death squad in 1976. Banzer's regime cracked down on leftist and socialist opposition and other forms of dissent, resulting in the torture and deaths of a number of Bolivian citizens." - [Wikipedia](https://www.wikiwand.com/en/Bolivia)
 
 # Lead Up
+* Referendum
+* Supreme Court
+* Election
+* Protests
+* Coup?
 
 # Current Event
 
