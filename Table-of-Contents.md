@@ -9,3 +9,8 @@
 # Current Event
 
 # Future
+
+***
+# Leftist Narrative
+
+# Neoliberal Narrative
