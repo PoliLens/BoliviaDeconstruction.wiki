@@ -22,6 +22,19 @@
 
 # Neoliberal Narrative
 ***
+# Players
+### Morales
+* Charitable Take - Successful Socialist Leader Indigenous
+* Uncharitable Take - Narcissistic Egomaniac trying to keep power
+ 
+### OSA
+* Charitable Take
+* Uncharitable Take
+
+### Interm President
+* Charitable Take
+* Uncharitable Take
+
 # Terminology
 ### Coup d'etat
 ### Weak State
