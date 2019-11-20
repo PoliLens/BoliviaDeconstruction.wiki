@@ -46,3 +46,6 @@
 # Terminology
 ### Coup d'etat
 ### Weak State
+***
+
+https://www.as-coa.org/articles/timeline-evo-morales-resigns-bolivian-presidency
